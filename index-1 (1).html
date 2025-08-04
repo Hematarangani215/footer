@@ -1,0 +1,839 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day-3</title>
+    <!-- <link rel="stylesheet" href="style.css" /> -->
+    <style>
+        /* .grand-parents p {
+            background-color: yellow;
+            color: red;
+            text-align: center;
+            width: 300px;
+            height: 150px;
+        } */
+        /* .parent > .subchild > h1 {
+            color: red;
+        } */
+        /* .parent {
+
+        } */
+        /*  nav ul {
+            display: flex;
+         }
+         ul li {
+            list-style: none;
+            text-align: center;
+            padding: 14px 16px;
+         }
+         li a {
+            text-decoration: none;
+         } */
+        /* .mpc-group>option {
+            color: red;
+        }
+
+        .cec-group>option {
+            color: blue;
+        } */
+        /* a:link {
+            font-size: 40px;
+        }
+        a:hover {
+            font-size: 30px;
+        }
+        a:active {
+
+        } */
+        /* input:autofill {
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        } */
+        /* input:checked {
+            border: 5px solid red;
+            outline: 5px solid yellow;
+        } */
+       /*  span {
+            display: none;
+            padding: 20px;
+            text-align: center;
+            width: 200px;
+            border: 2px solid red;
+        }
+        div:hover ~ span {
+            display: block;
+        } */
+        /* h1 {
+            text-transform: capitalize;
+        } */
+        /* span::before {
+            content: "₹ ";
+        } */
+        /* a[href] {
+            color: red;
+        }
+        div[id="c-1"] {
+            color: blue;
+        } */
+        /* .parent {
+            width: 50%;
+            height: 200px;
+            border: 1px solid red;
+            padding: 50px;
+        }
+        .child {
+            border: 1px solid red;
+        }
+        .parent-1 {
+            width: 150px;
+            height: 300px;
+            border: 1px solid red;
+            padding: 50px;
+        } */
+        /* p {
+            padding: 15px;
+            border: 2px solid red;
+            max-width: 250px;
+            overflow: auto;
+        }
+        .static {
+            position: static;
+            bottom: 100px;
+            right: 0;
+        }
+        .relative {
+            position: relative;
+            top: 0px;
+            left: 50px;
+        } */
+        /* .fixed {
+            position: fixed;
+            bottom: 0;
+            right: 0;
+        } */
+        /* .absolute {
+            position: absolute;
+            top: 0px;
+            left: 50px;
+        }
+        .badge {
+            position: absolute;
+            top: 0;
+            left: 5px;
+            border: 2px solid red;
+            width: 75px;
+            padding: 8px 32px;
+            background-color: yellow;
+            color: red;
+        }
+        .sticky {
+            position: sticky;
+            top: 0;
+        } */
+         /* .parent {
+            width: 110px;
+            border: 2px solid red;
+            position: relative;
+            padding: 15px;
+         }
+         .accessories {
+            border: 2px solid red;
+            text-align: center;
+         }
+         .badge {
+            position: absolute;
+            top: 5px;
+            left: 5px;
+            background-color: yellow;
+            color: red;
+            padding: 6px 7px;
+         } */
+        /* .parent {
+            background: #fff;
+            min-height: 126px;
+            position: relative;
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            width: 50%;
+        }
+        .child-1 {
+            padding-left: 24px;
+            min-width: 90px;
+            padding: 16px;
+            cursor: pointer;
+            text-decoration: none;
+            position: relative;
+        }
+        .sub-child {
+            text-align: center;
+        }
+        .image-child {
+            margin-bottom: 12px;
+            position: relative;
+            margin: auto;
+            min-width: inherit;
+            min-height: inherit;
+            align-items: center;
+            display: flex;
+            justify-content: center;
+        }
+        .title-child {
+            font-family: inter_semi_bold,fallback-inter_semi_bold,Arial,sans-serif;
+            font-size: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        } */
+         * {
+            box-sizing: border-box;
+         }
+         body {
+            margin: 0;
+            padding: 0;
+         }
+        .parent {
+            display: flex;
+            width: 100%;
+        }
+        .parent div {
+            width: 50%;
+        }
+        .parent .child-1 > img {
+            width: inherit;
+            height: inherit;
+            height: 100%;
+            width: 100%;
+        }
+        .parent > .child-2 {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 10px;
+            background-color: #60d7f3;
+        }
+        .parent > .child-2 > .logo {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 10px;
+        }
+        .parent > .child-2 > .login-form {
+            display: flex;
+            flex-direction: column;
+        }
+    </style>
+</head>
+<body>
+    <div class="parent">
+        <div class="child-1">
+            <img src="1.png" alt="">
+        </div>
+        <div class="child-2">
+            <div class="logo">
+                <img src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/fkheaderlogo_exploreplus-44005d.svg" alt="">
+            </div>
+            <div class="login-form">
+                <input type="text" placeholder="Enter name">
+                <input type="text" placeholder="Enter Phone">
+                <button>Submit</button>
+            </div>
+        </div>
+    </div>
+    <!-- <div class="parent">
+        <a href="" class="child-1">
+            <div class="sub-child">
+                <div class="image-child">
+                    <img src="https://rukminim2.flixcart.com/flap/64/64/image/29327f40e9c4d26b.png?q=100" style="width: 64px; height: 64px;" alt="">
+                </div>
+                <div class="title-child">
+                    <span>Kilos</span>
+                </div>
+            </div>
+        </a>
+        <a href="" class="child-1">
+            <div class="sub-child">
+                <div class="image-child">
+                    <img src="https://rukminim2.flixcart.com/flap/64/64/image/22fddf3c7da4c4f4.png?q=100" style="width: 64px; height: 64px;" alt="">
+                </div>
+                <div class="title-child">
+                    <span>Mobiles</span>
+                </div>
+            </div>
+        </a>
+        <a href="" class="child-1">
+            <div class="sub-child">
+                <div class="image-child">
+                    <img src="https://rukminim2.flixcart.com/flap/64/64/image/22fddf3c7da4c4f4.png?q=100" style="width: 64px; height: 64px;" alt="">
+                </div>
+                <div class="title-child">
+                    <span>Mobiles</span>
+                </div>
+            </div>
+        </a>
+        <a href="" class="child-1">
+            <div class="sub-child">
+                <div class="image-child">
+                    <img src="https://rukminim2.flixcart.com/flap/64/64/image/22fddf3c7da4c4f4.png?q=100" style="width: 64px; height: 64px;" alt="">
+                </div>
+                <div class="title-child">
+                    <span>Mobiles</span>
+                </div>
+            </div>
+        </a>
+        <a href="" class="child-1">
+            <div class="sub-child">
+                <div class="image-child">
+                    <img src="https://rukminim2.flixcart.com/flap/64/64/image/22fddf3c7da4c4f4.png?q=100" style="width: 64px; height: 64px;" alt="">
+                </div>
+                <div class="title-child">
+                    <span>Mobiles</span>
+                </div>
+            </div>
+        </a>
+    </div> -->
+    <!-- <div class="parent">
+        <div class="badge">Bestseller</div>
+        <img src="https://rukminim2.flixcart.com/image/120/120/xif0q/smartwatch/5/v/s/-original-imagxrhetgfuebnn.jpeg?q=80" alt="">
+        <h4 class="accessories">Watch</h4>
+        <p>Fastrack Smartwatches sekhsfkadhfkadfkassfb
+            asfekasfjalddjflasdfjoalsdf
+
+            aslfknasdkflnasskldfnkasdfka
+            as;dfkadsflasfdjlasdfja;ldf
+            asdfkasjfllassjdfkas
+        </p>
+    </div> -->
+
+    <!-- What is position property ?
+    position: 
+
+    position values are 5 type:
+
+    static - top, right, bottom, left not work
+    relative
+    fixed
+    absolute
+    sticky
+    additional:
+    top, right, left, bottom
+    -->
+
+   <!--  <p class="static">Static</p>
+    <h1>Heading block</h1>
+    <p class="relative">Relative</p>
+    <p class="absolute">Absolute</p>
+ -->
+    <!-- <div class="relative">
+        <img src="https://rukminim2.flixcart.com/image/612/612/xif0q/sari/k/j/a/free-pari-24-shoppershopee-unstitched-original-imah4vgmjwwczydp.jpeg?q=70" alt="">
+        <div class="badge">
+            Bestseller
+        </div>
+    </div> -->
+    <!-- <p class="fixed">Fixed</p> -->
+    
+  <!--   Position property conditions:
+
+     -->
+     
+
+    
+    
+  <!-- <div class="parent">
+    <div class="child">
+        <h1 align="center">Center</h1>
+    </div>
+  </div>
+  <br>
+  <div class="parent-1">
+    <table class="table-section">
+        <thead>
+            <tr>
+                <th></th>
+                <th></th>
+                <th></th>
+                <th></th>
+                <th></th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <th></th>
+                <th></th>
+                <th></th>
+            </tr>
+        </tfoot>
+    </table>
+  </div> -->
+  <!-- 1 inch = 96px
+  72 inch x 96px = 6912px;
+  % -->
+ <!--    border-width: top right bottom left;
+    padding: top right bottom left;
+    margin: top right bottom left;
+
+    border-width: (top+bottom) (right+left); border-width: 10px 20px;
+    border-width: 10px; (top-10, right-10, bottom-10, left-10)
+
+    border: width style color;
+    border: 2px solid red; -->
+
+    <!-- What is margin ?
+
+    <div class="width">
+        <h3>This is text</h3>
+    </div> -->
+
+    
+    <!-- colors 3 types:
+
+    yellow, 
+    black
+    yellow-pink
+
+    1. color: red, green, blue;
+    2. Hexadecimal #ccff00 #red green blue - #RR GG BB - 0 - 255 - #000000 | #ffffff - #fff
+    3. rgb(red, green, blue) - rgb - yellow
+
+    color: #ebbda1 -->
+  <!--   <a href="">Zomoto</a>
+    <div id="c-1">Some text here-1....,</div>
+    <div id="c-2">Some text here-2....,</div>
+    <div>
+        <p></p>
+        <p></p>
+        <p></p>
+        <p></p>
+        <p></p>
+        <p></p>
+        <p></p>
+        <p></p>
+        <p></p>
+        <p></p>
+    </div> -->
+    <!-- <h1>this is my practise page</h1> -->
+     <!-- <p>The pen cost is:<span>40</span></p> -->
+
+   <!--  <form action="" autocomplete="on">
+        <input type="text" class="firstname" name="firstname" placeholder="Enter name">
+        <input type="text" name="lastname" placeholder="Enter name">
+
+        <label>Male</label><input type="checkbox" name="gender" value="male">
+        <label>FeMale</label><input type="checkbox" name="gender" value="female">
+        <label>Others</label><input type="checkbox" name="gender" value="others">
+    </form> -->
+    <!-- <a href="https://www.amazon.com">Amazon</a> -->
+    <!-- 
+    <form>
+        <select name="" id="">
+            <option value="">Select Course</option>
+            <option value="">MPC</option>
+            <optgroup class="mpc-group">
+                <option value="">Maths</option>
+                <option value="">Physics</option>
+                <option value="">Chemistry</option>
+            </optgroup>
+            <option value="">CEC</option>
+            <optgroup class="cec-group">
+                <option value="">Civics</option>
+                <option value="">Economics</option>
+                <option value="">Commerce</option>
+            </optgroup>
+            <option value="">HEC</option>
+        </select>
+    </form> -->
+    <!--  <div class="parent">
+        <div class="header"></div>
+        <div class="sidebar"></div>
+        <div class="main">
+            <div class="img-block-1">
+                <div class="image-block"></div>
+                <div class="title-block"></div>
+            </div>
+        </div>
+    </div> -->
+    <!-- <span>Hi this My Practice <div>Page</div></span>
+    <div>Hi this My Practice <span style="color: red;">Page</span></div> -->
+    <!-- <nav>
+    <ul>
+        <li><a href="https://www.google.com">Google</a></li>
+        <li><a href="https://www.google.com">Flipkart</a></li>
+        <li><a href="https://www.google.com">Amazon</a></li>
+        <li><a href="https://www.google.com">Meesho</a></li>
+    </ul>
+</nav> -->
+    <!--     what is CSS Selector ?
+
+    CSS selectors into five types
+
+    Simple selectors
+        Ex:- 1. Element name | Tag Name 
+        2. id
+        3. Class
+        4. * (Ignore)
+        5. Grouping Selector Element name | Tag Name,  Element name | Tag Name
+
+
+    h1  selector or id="value" or class="value-1 value-2 n-values"
+
+    some css code  -->
+
+
+    <!--     Combinator selectors
+    Note:-  ఒకటి కంటే ఎక్కువ simple selector ను కలిగి…,
+    Four combinators: 
+                1. Descendant combinator (space)
+                2. Child combinator (>)
+                3. Next sibling combinator (+)
+                4. Subsequent-sibling combinator (~)
+ -->
+
+    <!-- <h1>Descendant combinator</h1>
+    <p>This is another paragraph block-1</p>
+    <div class="grand-parents">
+        <p class="father-1">This is parent Block-2</p>
+        <div class="father-2">
+            <p class="cousine-sister">This is another paragraph block-3</p>
+        </div>
+        <p class="father-3">This is another paragraph block-4</p>
+    </div>
+    <p>This is another paragraph block-5</p> -->
+
+    <!-- <h1>Child combinator</h1>
+    <div class="parent">
+        <p>This my children-1</p>
+        <p>This my children-2</p>
+        <p>This my children-3</p>
+        <p>This my children-4</p>
+        <div class="subchild">
+            <p>This my children-5</p>
+            <h1>This is subchild heading part</h1>
+            <p>This my children-6</p>
+        </div>
+        <p>This my children-7</p>
+        <h1>Heading Part</h1>
+        <p>This my children-8</p>
+    </div>
+    <p>This my children-9</p>
+    <p>This my children-10</p> -->
+
+    <!--     <h1>Next Sibling combinator</h1>
+    <div class="parent">
+        <p>Paragraph - 1</p>
+        <div>Heading-1</div>
+        <p>Paragraph - 2</p>
+        <p>Paragraph - 3</p>
+        <div>Heading-2</div>
+        <p>Paragraph - 4</p>
+        <p>Paragraph - 5</p>
+        <p>Paragraph - 6</p>
+        <h1>Heading-3</h1>
+        <h2>Heading-3</h2>
+        <div>
+            <p>Paragraph - 7</p>
+        </div>
+        <p>Paragraph - 5</p>
+    </div>
+    <p>Paragraph - 1</p>
+    <p>Paragraph - 2</p> -->
+    <!-- <h1>This is header part-1</h1>
+    <div class="parent">
+        <h1>This is header part-2</h1>
+        <h1>This is header part-3</h1>
+        <div>
+            <h1>This is header part-4</h1>
+            <h1>This is header part-5</h1>
+        </div>
+        <h1>This is header part-6</h1>
+    </div>
+    <h1>This is header part-7</h1> -->
+    <!--  Pseudo-class selectors
+    Note:-  క్రింద పేరుకొన్న ఆర్డర్ లోన్ ఉండాలి
+    Ex:- selector:pseudo-class {} & selector.class-name:hover {}
+                1. a:link
+                2. a:visited
+                3. a:hover
+                4. A:active
+
+    Pseudo-elements selectors
+    Note:- Tag or Element lo oka part ki maatrame styles apply
+    First letter or First Line
+    Add before or After
+    Ex:- selector::pseudo-class {} & selector::hover {} -->
+
+    <!-- 1. :link
+    2. :active
+    3. :auto-fill - input - tag
+    4. :checked - input - tag
+    5. :disabled - input - tag
+    6. :first - div and few other tags
+    7. :first-child - div and few other tags
+    8. :focus - input - tag
+    9. :focus-visible - input - tag
+    10. :focus-within - input - tag
+    11. :hover - a | div |  few other tags
+    12. :invalid - input - tag
+    13. :last-child  - div and few other tags
+    14. :required - input - tag
+    15. :root (Ignore)
+    16. :valid - input - tag
+    17. :user-valid - input - tag
+    18. :user-invalid - input - tag -->
+
+
+    <!-- <p id="paragraph" class="paragraph paragraph-1">This is my paragraph</p>
+    <h1 id="paragraph" class="paragraph paragraph-1">Inline Css</h1>
+    <h1 id="paragraph" class="paragraph paragraph-1">Inline Css-1</h1>
+    <h1 id="paragraph" class="paragraph paragraph-1">Inline Css-1</h1>
+    <h1 id="paragraph" class="paragraph paragraph-1">Inline Css-1</h1>
+    <h1 id="paragraph" class="paragraph paragraph-1">Inline Css-1</h1> -->
+    <!--     css 
+
+    background-color: red....,
+    color: green....,
+    height: 150px;
+    width: 50%; -->
+
+    <!--  <table>
+    <thead>
+        <tr>
+            <th>S.No</th>
+            <th>Name</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>1</td>
+            <td>Manikanta</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>Manikanta-2</td>
+        </tr>
+    </tbody>
+    <tfoot></tfoot>
+</table> -->
+
+    <!-- <h1 style="color: #ccff00;background-color: black;">Inline Css</h1>
+<p style="font-size: 50px;">thwoshaosgnal sgnasslgnalgjalsfjaldgfjaoddfjoadjgfoaddigfj</p>
+
+
+<table class="table-1 table-2 table-3">
+    <thead>
+        <tr>
+            <th>S.No</th>
+            <th>Name</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>1</td>
+            <td>Manikanta</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>Manikanta-2</td>
+        </tr>
+    </tbody>
+    <tfoot></tfoot>
+</table> -->
+
+    <!-- 3 Attributes Universal
+
+1. style
+2. id
+3. class -->
+
+    <!-- CSS 3 Types:
+
+1. Inline - style=""
+2. Internal - Inside the header tag - <style></style>
+3. External - Inside the header tag - <link />
+ -->
+    <!-- CSS - What is CSS ?
+
+selector {
+    property: value;
+    property: value;
+    property: value;
+    property: value;
+    property: value;
+    property: value;
+    property: value;
+    property: value;
+    property: value;
+    property: value;
+    property: value;
+    property: value;
+    property: value;
+    unlimited....,
+} -->
+
+
+    <!-- 
+Attributes 
+1. id="" - customized-values - manikanta
+2. class=""
+
+Attributes conditions:
+
+1. id="" - Unique only one value
+2. class="" - multiple values but each value between add space
+
+<h1 id="h1">Hello everyone!</h1>
+<h1 class="h1 h1-color">Hello everyone!</h1>
+
+id - #h1
+class - .h1 .h1-color -->
+
+    <!--   method Values 2 types
+    1. Get method - 
+    2. Post method - -->
+    <!-- customized names
+    a-z, _ 
+    id=""
+    class="" -->
+
+    <!-- Get not secured
+    Data limitation -->
+    <!-- <form action="" method="post">
+        <label>System Generated ID: </label>
+        <input type="text" name="id" value="101" disabled="disabled" />
+        <br>
+        <label>System Generated ID: </label>
+        <input type="text" name="id" value="101" readonly="readonly" />
+        <br>
+        <label>First Name: </label>
+        <input type="text" name="first_name" autofocus placeholder="Enter first name" minlength="3" required="required" />
+        <br>
+        <label>Last Name: </label>
+        <input type="text" name="last_name" placeholder="Enter last name" required="required" />
+        <br>
+        <label>Username: </label>
+        <input type="text" name="username" placeholder="Enter username" required="required" >
+        <br>
+        <label>Password: </label>
+        <input type="password" placeholder="Enter password">
+        <br>
+        <label>Phone: </label>
+        <input type="tel" placeholder="Enter phone number" />
+        <br>
+        <label>Email: </label>
+        <input type="email" placeholder="Enter Email" />
+        <br>
+        <label>Male: </label>
+        <input type="radio" value="gender" />
+        <label>Female: </label>
+        <input type="radio" value="gender" />
+        <br>
+        <label>MPC: </label>
+        <input type="checkbox">
+        <br>
+        <label>CEC: </label>
+        <input type="checkbox">
+        <br>
+        <label>Date of Birth: </label>
+        <input type="date" min="2024-05-01" max="2025-05-03">
+        <br>
+        <label>Color: </label>
+        <input type="color">
+        <br>
+        <label>Upload File: </label>
+        <input type="file" name="" multiple="multiple">
+        <br>
+        <label>Quantity: </label>
+        <input type="number">
+         <br><br>
+        <label>Address: </label>
+        <textarea value="Enter address here....,"> </textarea>
+        <br><br>
+        <label>Select Course: </label>
+        <select name="course">
+            <option value="">Select Course</option>
+            <option value="mpc">MPC</option>
+            <option value="cec">CEC</option>
+        </select>
+        <br><br>
+        <input type="submit">
+        <input type="reset" >
+    </form> -->
+    <!--     Form Tag Conditions:
+
+    input tag and label tag should be use only in the form tag
+ -->
+</body>
+
+</html>
